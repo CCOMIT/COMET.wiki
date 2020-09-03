@@ -11,7 +11,26 @@ Purpose of meeting was *"Exchange of information and develop project plans inclu
 * Pat likes the idea of badges or some kind of achievement system, but the others didn't seem to care about that.
 * The idea of an "item bank" was brought up but not discussed in depth while I was on the Zoom
   * Seemed like this is a list that only certain roles can add questions to, and then only those questions can be used to build a survey
+* Sounds like they definitely want to incorporate some kind of scoring algorithm, but that will come later.
+* Susan provided a *Stages/tasks in Developing the Clinical Assessment form* document
 
+My design thoughts, post meeting:
+
+* My Evals 
+  * DataTable of completed surveys
+  * New eval
+    * Rater chooses clerkship, then student, then survey  
+      -or-  
+      Rater chooses student, and the clerkship is inferred?
+* Admin
+  * Survey history/review
+  * Item bank
+    * Question builder with live preview
+  * Survey builder
+  * Notification scheduling
+  * Reports
+  * Users/Roles
+  
 
 # Zoom meeting - 7/10/2020 10am
 
