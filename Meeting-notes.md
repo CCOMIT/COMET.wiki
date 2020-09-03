@@ -1,5 +1,19 @@
 # Zoom meeting - 7/10/2020 10am
 
+Attended by myself, Dan, Eric, Susan, Pat, Donna.  I had to drop out about 40 mins.
+
+Purpose of meeting was *"Exchange of information and develop project plans including a rough timeline."*
+
+* Susan went through the latest draft of the core Clinical Assessment Form
+* I demoed the 23andMe survey approach and they seemed receptive.
+  * Some concern about the auto-advance.  Stressed that ability to review their answers before submitting is important.  May need to leave them on question until they click a "next" button of some sort.
+  * I think it was Donna that suggested questions would not drop of until a section has been completed.
+* Pat likes the idea of badges or some kind of achievement system, but the others didn't seem to care about that.
+* The idea of an "item bank" was brought up but not discussed in depth while I was on the Zoom
+  * Seemed like this is a list that only certain roles can add questions to, and then only those questions can be used to build a survey
+
+# Zoom meeting - 7/10/2020 10am
+
 Attended by myself, Dan, Eric, Chris O, Susan, Pat, Donna
 
 Purpose of meeting was to investigate possibility of rewriting the student evaluation feature of Chris C's ClerkshipEvaluations app.
