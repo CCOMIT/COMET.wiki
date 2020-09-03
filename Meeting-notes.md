@@ -1,4 +1,4 @@
-# Zoom meeting - 7/10/2020 10am
+# Zoom meeting - 9/3/2020 10am
 
 Attended by myself, Dan, Eric, Susan, Pat, Donna.  I had to drop out about 40 mins.
 
