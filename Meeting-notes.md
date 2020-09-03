@@ -12,6 +12,7 @@ Purpose of meeting was *"Exchange of information and develop project plans inclu
 * The idea of an "item bank" was brought up but not discussed in depth while I was on the Zoom
   * Seemed like this is a list that only certain roles can add questions to, and then only those questions can be used to build a survey
 
+
 # Zoom meeting - 7/10/2020 10am
 
 Attended by myself, Dan, Eric, Chris O, Susan, Pat, Donna
