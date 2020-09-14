@@ -22,6 +22,7 @@ My design thoughts, post meeting:
     * Rater chooses clerkship, then student, then survey  
       -or-  
       Rater chooses student, and the clerkship is inferred?
+  * What are rules for editing saved evals?
 * Admin
   * Survey history/review
   * Item bank
