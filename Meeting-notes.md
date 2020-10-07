@@ -1,3 +1,18 @@
+# Zoom meeting - 10/7/2020 9am
+
+90 min meeting attended by myself and Eric.
+
+* Eric brought up possible requirement of someone needing to complete a survey on someone else's behalf.
+* Eric brought up possible requirement of admin being able to make changes to someone else's survey.
+* Eric brought up probable requirement of being able to tie questions together for aggregate purposes.  For example, if a question gets reworded with the exact same meaning, different punctuation, etc, need a way to indicate they should be treated as the same question in aggregated reporting.
+* We discussed how a COMET admin would indicate that a survey is required for a given clerkship, and how they would get a list of surveys to choose from at that point.  We realized that that person would not necessarily have designer rights in SurveyStore, so we will need some kind of read only role that allows them to query for a list of surveys that they can't necessarily access in SurveyStore.
+
+# Clinical Experiences Committee Zoom meeting - 9/3/2020 7am
+
+Attended by myself, Eric and many others from the CEC group.
+
+Donna presented ppt and brought up question of what level of mobile support should be supported.  It was more of a "think about this and we'll decide later" discussion than anything that was useful for our purposes.
+
 # Zoom meeting - 9/3/2020 10am
 
 Attended by myself, Dan, Eric, Susan, Pat, Donna.  I had to drop out about 40 mins.
